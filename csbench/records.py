@@ -48,6 +48,7 @@ class Response:
     output_tokens: int
     request_id: str | None
     latency_s: float = 0.0
+    reasoning: str = ""  # Thinking text, when the API returns it apart.
 
 
 @attrs.define

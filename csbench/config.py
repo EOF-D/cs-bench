@@ -13,6 +13,7 @@ REPORT_FILE = ROOT / "report.md"
 
 NUM_SAMPLES = 5
 MAX_TOKENS = 64_000
+THINKING_BUDGET = 32_000
 TEST_TIMEOUT_S = 60
 
 DOCKER = ["docker", "--context", "orbstack"]

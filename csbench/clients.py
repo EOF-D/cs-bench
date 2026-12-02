@@ -43,11 +43,15 @@ def call_omlx(model: Model, prompt: str, _schema: dict[str, object]) -> Response
         model=model.model_id,
         max_tokens=config.MAX_TOKENS,
         messages=[{"role": "user", "content": prompt}],
-        extra_body={"chat_template_kwargs": {"enable_thinking": True}},
+        extra_body={
+            "chat_template_kwargs": {"enable_thinking": True},
+            "thinking_budget": config.THINKING_BUDGET,
+        },
     )
 
     choice = completion.choices[0]
     usage = completion.usage
+    extra = choice.message.model_extra or {}
 
     return Response(
         model_id=model.model_id,
@@ -56,6 +60,7 @@ def call_omlx(model: Model, prompt: str, _schema: dict[str, object]) -> Response
         input_tokens=usage.prompt_tokens if usage else 0,
         output_tokens=usage.completion_tokens if usage else 0,
         request_id=completion.id,
+        reasoning=extra.get("reasoning_content") or "",
     )
 
 
