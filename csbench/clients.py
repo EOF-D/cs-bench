@@ -36,19 +36,14 @@ def call_anthropic(model: Model, prompt: str, schema: dict[str, object]) -> Resp
     )
 
 
-def call_omlx(model: Model, prompt: str, schema: dict[str, object]) -> Response:
-    # TODO: Find how to turn on Nemotron reasoning in its model card.
-    # TODO: Check that oMLX honors response_format.
-    client = OpenAI(base_url=os.environ["OMLX_URL"], api_key="local")
+def call_omlx(model: Model, prompt: str, _schema: dict[str, object]) -> Response:
+    client = OpenAI(base_url=os.environ["OMLX_URL"], api_key=os.environ["OMLX_API_KEY"])
 
     completion = client.chat.completions.create(
         model=model.model_id,
         max_tokens=config.MAX_TOKENS,
         messages=[{"role": "user", "content": prompt}],
-        response_format={
-            "type": "json_schema",
-            "json_schema": {"name": "submission", "schema": schema, "strict": True},
-        },
+        extra_body={"chat_template_kwargs": {"enable_thinking": True}},
     )
 
     choice = completion.choices[0]

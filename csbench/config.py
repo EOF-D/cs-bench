@@ -25,7 +25,9 @@ SANDBOX_FLAGS = (
 MODELS: dict[str, Model] = {
     "opus-5.5": Model("anthropic", "claude-opus-5-5", 4.0, 20.0),
     "opus-5": Model("anthropic", "claude-opus-5", 5.0, 25.0),
-    "nemotron-3.5-bolt": Model("omlx", "TODO/v1/models", 0.0, 0.0),
+    "nemotron-3.5-bolt": Model(
+        "omlx", "NVIDIA-Nemotron-3.5-Bolt-74B-A9B-24GB-MLX", 0.0, 0.0
+    ),
 }
 
 # Problems to benchmark.
