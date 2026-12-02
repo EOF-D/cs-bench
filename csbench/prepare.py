@@ -15,7 +15,10 @@ def load_problems() -> dict[str, Problem]:
 
 def prepare() -> None:
     if config.RESPONSES_DIR.exists() and config.PROBLEM_SET_FILE.exists():
-        raise SystemExit("v1 is frozen (responses/ exists); bump to v2.")
+        raise SystemExit(
+            f"{config.PROBLEM_SET_FILE.name} is frozen (responses/ exists); "
+            "bump PROBLEM_SET_FILE to a new version."
+        )
 
     kept: list[Problem] = []
     dropped = 0
