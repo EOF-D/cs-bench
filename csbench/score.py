@@ -1,5 +1,5 @@
 import json
-from collections import Counter, defaultdict
+from collections import Counter
 from statistics import mean
 
 import attrs
@@ -12,14 +12,16 @@ from .submission import parse_submission
 
 HUMAN = "human"
 MISSING = "-"
-COLUMNS = [
-    "model",
-    "pass@1",
-    f"pass@{config.NUM_SAMPLES}",
-    "PEP 8 issues",
-    "banned hits",
-    "$ per solved",
-    "time per solved",
+
+# Problem ids go between these in the summary table.
+SUMMARY_HEAD = ["model", "passed"]
+SUMMARY_TAIL = ["PEP 8 issues", "average time", "total cost", "cost per pass"]
+
+SUMMARY_LEGEND = [
+    "- **passed**: total samples passed for each model.",
+    "- **p1, p2, ...**: the same but per problem.",
+    "- **PEP 8 issues**: average pycodestyle warnings per graded sample.",
+    "- **cost per pass**: total cost divided by passing samples.",
 ]
 
 
@@ -42,10 +44,6 @@ def grade_all(problems: dict[str, Problem]) -> list[Row]:
     return rows
 
 
-def per_solved(total: float, solved: int) -> float | None:
-    return total / solved if solved else None
-
-
 def format_time(seconds: float | None) -> str:
     if seconds is None:
         return MISSING
@@ -56,35 +54,42 @@ def format_time(seconds: float | None) -> str:
     return f"{seconds / 60:.1f}min"
 
 
-def summarize(model: str, rows: list[Row]) -> list[str]:
-    """One report row: pass rates, style, cost and time for one model."""
-    passes: defaultdict[str, list[bool]] = defaultdict(list)
-    for row in rows:
-        passes[row.problem].append(row.status == "pass")
+def format_passed(rows: list[Row]) -> str:
+    if not rows:
+        return MISSING
 
-    pass_at_1 = mean(sum(p) / len(p) for p in passes.values())
-    pass_at_k = mean(float(any(p)) for p in passes.values())
-    pep8 = [row.pep8 for row in rows if row.pep8 is not None]
-    banned_hits = sum(1 for row in rows if row.banned)
+    return f"{sum(row.status == 'pass' for row in rows)}/{len(rows)}"
 
+
+def markdown_row(cells: list[str]) -> str:
+    return "| " + " | ".join(cells) + " |"
+
+
+def markdown_table(header: list[str], body: list[list[str]]) -> str:
+    rows = [markdown_row(header), markdown_row(["---"] * len(header))]
+    return "\n".join(rows + [markdown_row(cells) for cells in body])
+
+
+def summarize(model: str, rows: list[Row], problems: dict[str, Problem]) -> list[str]:
     solved = sum(row.status == "pass" for row in rows)
-    cost = per_solved(sum(row.cost_usd for row in rows), solved)
+    pep8 = [row.pep8 for row in rows if row.pep8 is not None]
 
     # NOTE: Rows without a time (human with unknown minutes) are left out.
-    timed = [row for row in rows if row.latency_s is not None]
-    seconds = per_solved(
-        sum(row.latency_s or 0.0 for row in timed),
-        sum(row.status == "pass" for row in timed),
-    )
+    timed = [row.latency_s for row in rows if row.latency_s is not None]
+    total_cost = sum(row.cost_usd for row in rows)
+    priced = model != HUMAN
 
     return [
         model,
-        f"{pass_at_1:.2f}",
-        f"{pass_at_k:.2f}",
+        f"{format_passed(rows)} ({solved / len(rows):.0%})",
+        *[
+            format_passed([row for row in rows if row.problem == problem_id])
+            for problem_id in problems
+        ],
         f"{mean(pep8):.1f}" if pep8 else MISSING,
-        str(banned_hits),
-        f"${cost:.2f}" if cost is not None and model != HUMAN else MISSING,
-        format_time(seconds),
+        format_time(mean(timed) if timed else None),
+        f"${total_cost:.2f}" if priced else MISSING,
+        f"${total_cost / solved:.2f}" if priced and solved else MISSING,
     ]
 
 
@@ -95,35 +100,48 @@ def missing_sample_warnings(
     counts = Counter(row.problem for row in rows)
 
     return [
-        f"warning: {model}/{problem_id} has {counts[problem_id]} of {expected} samples"
+        f"- `{model}/{problem_id}` has {counts[problem_id]} of {expected} samples"
         for problem_id in problems
         if counts[problem_id] < expected
     ]
 
 
-def markdown_row(cells: list[str]) -> str:
-    return "| " + " | ".join(cells) + " |"
-
-
 def build_report(rows: list[Row], problems: dict[str, Problem]) -> str:
-    table = [markdown_row(COLUMNS), markdown_row(["---"] * len(COLUMNS))]
+    by_model = {
+        model: [row for row in rows if row.model == model]
+        for model in [*config.MODELS, HUMAN]
+    }
+
+    models = [model for model, model_rows in by_model.items() if model_rows]
+
     warnings: list[str] = []
-
-    for model in [*config.MODELS, HUMAN]:
-        model_rows = [row for row in rows if row.model == model]
-        if not model_rows:
-            continue
-
+    for model in models:
         if model != HUMAN:
-            warnings += missing_sample_warnings(model, model_rows, problems)
+            warnings += missing_sample_warnings(model, by_model[model], problems)
 
-        table.append(markdown_row(summarize(model, model_rows)))
+    parts = [
+        "# csbench report",
+        "## Summary",
+        markdown_table(
+            [*SUMMARY_HEAD, *problems, *SUMMARY_TAIL],
+            [summarize(model, by_model[model], problems) for model in models],
+        ),
+        "",
+        *SUMMARY_LEGEND,
+        "",
+    ]
 
-    report = "\n".join(table)
     if warnings:
-        report += "\n\n" + "\n".join(warnings)
+        parts += ["## Incomplete coverage", ""]
+        parts += warnings
+        parts += [
+            "",
+            "Pass rates above count only the samples that exist, so these models "
+            "are not directly comparable to the complete ones.",
+            "",
+        ]
 
-    return report
+    return "\n".join(parts).rstrip()
 
 
 def score() -> None:
