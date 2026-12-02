@@ -80,7 +80,7 @@ def grade(
         row.status = "no_code"
         return row
 
-    result = run_tests(files, problem.test_file, problem.tests)
+    result = run_tests(files, problem.test_file, problem.tests, problem.data_files)
     if result.timed_out:
         row.status = "timeout"
 

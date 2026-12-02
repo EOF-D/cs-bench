@@ -15,11 +15,14 @@ def run_tests(
     files: dict[str, str],
     test_file: str,
     tests: str,
+    data_files: dict[str, str],
     timeout: int = config.TEST_TIMEOUT_S,
 ) -> TestRun:
     """Run the hidden tests against `files` in an offline container."""
     with tempfile.TemporaryDirectory() as tmp:
-        for name, code in {**files, test_file: tests}.items():
+        # Fixtures first, so code and tests win a name clash.
+        written = {**data_files, **files, test_file: tests}
+        for name, code in written.items():
             (Path(tmp) / name).write_text(code, encoding="utf-8")
 
         container = f"bench-{uuid.uuid4().hex}"

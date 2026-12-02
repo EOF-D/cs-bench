@@ -1,0 +1,831 @@
+Player 1's turn.
+You currently have 0 victory points.
+and
++0 to Claw
++0 to Fang
++0 to Scale
++0 to Tail
+
+Which beast will you persue?
+1: A Elk, worth 3 points. It has 21 Claw, 20 Fang, 22 Scale, and 15 Tail.
+2: A Ant, worth 1 points. It has 5 Claw, 4 Fang, 20 Scale, and 5 Tail.
+3: A Fish, worth 1 points. It has 5 Claw, 4 Fang, 20 Scale, and 5 Tail.
+4: A Fish, worth 1 points. It has 5 Claw, 4 Fang, 20 Scale, and 5 Tail.
+5: A Ant, worth 1 points. It has 5 Claw, 4 Fang, 20 Scale, and 5 Tail.
+10: A Gazelle, worth 2 points. It has 20 Claw, 20 Fang, 14 Scale, and 22 Tail.
+
+Which attribute will you use?
+1: Claw
+2: Fang
+3: Scale
+4: Tail
+
+Rolled a 3
+Rolled a 2
+Total: 5
+You claimed the Ant!
+
+Player 2's turn.
+You currently have 0 victory points.
+and
++0 to Claw
++0 to Fang
++0 to Scale
++0 to Tail
+
+Which beast will you persue?
+1: A Elk, worth 3 points. It has 21 Claw, 20 Fang, 22 Scale, and 15 Tail.
+2: A Deer, worth 2 points. It has 20 Claw, 20 Fang, 14 Scale, and 22 Tail.
+3: A Fish, worth 1 points. It has 5 Claw, 4 Fang, 20 Scale, and 5 Tail.
+4: A Fish, worth 1 points. It has 5 Claw, 4 Fang, 20 Scale, and 5 Tail.
+5: A Ant, worth 1 points. It has 5 Claw, 4 Fang, 20 Scale, and 5 Tail.
+10: A Gazelle, worth 2 points. It has 20 Claw, 20 Fang, 14 Scale, and 22 Tail.
+
+Which attribute will you use?
+1: Claw
+2: Fang
+3: Scale
+4: Tail
+
+Rolled a 1
+Rolled a 5
+Total: 10
+You failed to claim the Deer!
+
+Player 1's turn.
+You currently have 1 victory points.
+and
++0 to Claw
++1 to Fang
++0 to Scale
++0 to Tail
+
+Which beast will you persue?
+1: A Elk, worth 3 points. It has 21 Claw, 20 Fang, 22 Scale, and 15 Tail.
+2: A Deer, worth 2 points. It has 20 Claw, 20 Fang, 14 Scale, and 22 Tail.
+3: A Fish, worth 1 points. It has 5 Claw, 4 Fang, 20 Scale, and 5 Tail.
+4: A Fish, worth 1 points. It has 5 Claw, 4 Fang, 20 Scale, and 5 Tail.
+5: A Ant, worth 1 points. It has 5 Claw, 4 Fang, 20 Scale, and 5 Tail.
+10: A Gazelle, worth 2 points. It has 20 Claw, 20 Fang, 14 Scale, and 22 Tail.
+
+Which attribute will you use?
+1: Claw
+2: Fang
+3: Scale
+4: Tail
+
+Rolled a 3
+Rolled a 5
+Total: 12
++ 1 = 13
+You claimed the Fish!
+
+Player 2's turn.
+You currently have 0 victory points.
+and
++0 to Claw
++0 to Fang
++0 to Scale
++0 to Tail
+
+Which beast will you persue?
+1: A Elk, worth 3 points. It has 21 Claw, 20 Fang, 22 Scale, and 15 Tail.
+2: A Deer, worth 2 points. It has 20 Claw, 20 Fang, 14 Scale, and 22 Tail.
+3: A Rabbit, worth 1 points. It has 5 Claw, 15 Fang, 20 Scale, and 20 Tail.
+4: A Fish, worth 1 points. It has 5 Claw, 4 Fang, 20 Scale, and 5 Tail.
+5: A Ant, worth 1 points. It has 5 Claw, 4 Fang, 20 Scale, and 5 Tail.
+10: A Gazelle, worth 2 points. It has 20 Claw, 20 Fang, 14 Scale, and 22 Tail.
+
+Which attribute will you use?
+1: Claw
+2: Fang
+3: Scale
+4: Tail
+
+Rolled a 10
+Rolled a 5
+Total: 15
+You claimed the Fish!
+
+Player 1's turn.
+You currently have 2 victory points.
+and
++0 to Claw
++2 to Fang
++0 to Scale
++0 to Tail
+
+Which beast will you persue?
+1: A Elk, worth 3 points. It has 21 Claw, 20 Fang, 22 Scale, and 15 Tail.
+2: A Deer, worth 2 points. It has 20 Claw, 20 Fang, 14 Scale, and 22 Tail.
+3: A Rabbit, worth 1 points. It has 5 Claw, 15 Fang, 20 Scale, and 20 Tail.
+4: A Gazelle, worth 2 points. It has 20 Claw, 20 Fang, 14 Scale, and 22 Tail.
+5: A Ant, worth 1 points. It has 5 Claw, 4 Fang, 20 Scale, and 5 Tail.
+10: A Gazelle, worth 2 points. It has 20 Claw, 20 Fang, 14 Scale, and 22 Tail.
+
+Which attribute will you use?
+1: Claw
+2: Fang
+3: Scale
+4: Tail
+
+Rolled a 2
+Rolled a 3
+Total: 5
++ 2 = 11
+You failed to claim the Elk!
+
+Player 2's turn.
+You currently have 1 victory points.
+and
++1 to Claw
++0 to Fang
++0 to Scale
++0 to Tail
+
+Which beast will you persue?
+1: A Elk, worth 3 points. It has 21 Claw, 20 Fang, 22 Scale, and 15 Tail.
+2: A Deer, worth 2 points. It has 20 Claw, 20 Fang, 14 Scale, and 22 Tail.
+3: A Rabbit, worth 1 points. It has 5 Claw, 15 Fang, 20 Scale, and 20 Tail.
+4: A Gazelle, worth 2 points. It has 20 Claw, 20 Fang, 14 Scale, and 22 Tail.
+5: A Ant, worth 1 points. It has 5 Claw, 4 Fang, 20 Scale, and 5 Tail.
+10: A Gazelle, worth 2 points. It has 20 Claw, 20 Fang, 14 Scale, and 22 Tail.
+
+Which attribute will you use?
+1: Claw
+2: Fang
+3: Scale
+4: Tail
+
+Rolled a 1
+Rolled a 10
+Total: 11
+You claimed the Ant!
+
+Player 1's turn.
+You currently have 2 victory points.
+and
++0 to Claw
++2 to Fang
++0 to Scale
++0 to Tail
+
+Which beast will you persue?
+1: A Elk, worth 3 points. It has 21 Claw, 20 Fang, 22 Scale, and 15 Tail.
+2: A Deer, worth 2 points. It has 20 Claw, 20 Fang, 14 Scale, and 22 Tail.
+3: A Rabbit, worth 1 points. It has 5 Claw, 15 Fang, 20 Scale, and 20 Tail.
+4: A Gazelle, worth 2 points. It has 20 Claw, 20 Fang, 14 Scale, and 22 Tail.
+5: A Bear, worth 3 points. It has 21 Claw, 20 Fang, 22 Scale, and 15 Tail.
+10: A Gazelle, worth 2 points. It has 20 Claw, 20 Fang, 14 Scale, and 22 Tail.
+
+Which attribute will you use?
+1: Claw
+2: Fang
+3: Scale
+4: Tail
+
+Rolled a 1
+Rolled a 10
+Total: 11
++ 2 = 13
+You failed to claim the Gazelle!
+
+Player 2's turn.
+You currently have 2 victory points.
+and
++1 to Claw
++0 to Fang
++0 to Scale
++1 to Tail
+
+Which beast will you persue?
+1: A Elk, worth 3 points. It has 21 Claw, 20 Fang, 22 Scale, and 15 Tail.
+2: A Deer, worth 2 points. It has 20 Claw, 20 Fang, 14 Scale, and 22 Tail.
+3: A Rabbit, worth 1 points. It has 5 Claw, 15 Fang, 20 Scale, and 20 Tail.
+4: A Gazelle, worth 2 points. It has 20 Claw, 20 Fang, 14 Scale, and 22 Tail.
+5: A Bear, worth 3 points. It has 21 Claw, 20 Fang, 22 Scale, and 15 Tail.
+10: A Gazelle, worth 2 points. It has 20 Claw, 20 Fang, 14 Scale, and 22 Tail.
+
+Which attribute will you use?
+1: Claw
+2: Fang
+3: Scale
+4: Tail
+
+Rolled a 3
+Rolled a 4
+Total: 11
++ 1 = 12
+You claimed the Rabbit!
+
+Player 1's turn.
+You currently have 2 victory points.
+and
++0 to Claw
++2 to Fang
++0 to Scale
++0 to Tail
+
+Which beast will you persue?
+1: A Elk, worth 3 points. It has 21 Claw, 20 Fang, 22 Scale, and 15 Tail.
+2: A Deer, worth 2 points. It has 20 Claw, 20 Fang, 14 Scale, and 22 Tail.
+3: A Bear, worth 3 points. It has 21 Claw, 20 Fang, 22 Scale, and 15 Tail.
+4: A Gazelle, worth 2 points. It has 20 Claw, 20 Fang, 14 Scale, and 22 Tail.
+5: A Bear, worth 3 points. It has 21 Claw, 20 Fang, 22 Scale, and 15 Tail.
+10: A Gazelle, worth 2 points. It has 20 Claw, 20 Fang, 14 Scale, and 22 Tail.
+
+Which attribute will you use?
+1: Claw
+2: Fang
+3: Scale
+4: Tail
+
+Rolled a 5
+Rolled a 1
+Total: 10
+You failed to claim the Bear!
+
+Player 2's turn.
+You currently have 3 victory points.
+and
++2 to Claw
++0 to Fang
++0 to Scale
++1 to Tail
+
+Which beast will you persue?
+1: A Elk, worth 3 points. It has 21 Claw, 20 Fang, 22 Scale, and 15 Tail.
+2: A Deer, worth 2 points. It has 20 Claw, 20 Fang, 14 Scale, and 22 Tail.
+3: A Bear, worth 3 points. It has 21 Claw, 20 Fang, 22 Scale, and 15 Tail.
+4: A Gazelle, worth 2 points. It has 20 Claw, 20 Fang, 14 Scale, and 22 Tail.
+5: A Bear, worth 3 points. It has 21 Claw, 20 Fang, 22 Scale, and 15 Tail.
+10: A Gazelle, worth 2 points. It has 20 Claw, 20 Fang, 14 Scale, and 22 Tail.
+
+Which attribute will you use?
+1: Claw
+2: Fang
+3: Scale
+4: Tail
+
+Rolled a 3
+Rolled a 4
+Total: 11
++ 1 = 12
+You failed to claim the Bear!
+
+Player 1's turn.
+You currently have 2 victory points.
+and
++0 to Claw
++2 to Fang
++0 to Scale
++0 to Tail
+
+Which beast will you persue?
+1: A Elk, worth 3 points. It has 21 Claw, 20 Fang, 22 Scale, and 15 Tail.
+2: A Deer, worth 2 points. It has 20 Claw, 20 Fang, 14 Scale, and 22 Tail.
+3: A Bear, worth 3 points. It has 21 Claw, 20 Fang, 22 Scale, and 15 Tail.
+4: A Gazelle, worth 2 points. It has 20 Claw, 20 Fang, 14 Scale, and 22 Tail.
+5: A Bear, worth 3 points. It has 21 Claw, 20 Fang, 22 Scale, and 15 Tail.
+10: A Gazelle, worth 2 points. It has 20 Claw, 20 Fang, 14 Scale, and 22 Tail.
+
+Which attribute will you use?
+1: Claw
+2: Fang
+3: Scale
+4: Tail
+Choice out of range. Must be between 1 and 4
+1: Claw
+2: Fang
+3: Scale
+4: Tail
+Choice out of range. Must be between 1 and 4
+1: Claw
+2: Fang
+3: Scale
+4: Tail
+Selection must be a number.
+1: Claw
+2: Fang
+3: Scale
+4: Tail
+Selection must be a number.
+1: Claw
+2: Fang
+3: Scale
+4: Tail
+Selection must be a number.
+1: Claw
+2: Fang
+3: Scale
+4: Tail
+
+Rolled a 3
+Rolled a 5
+Total: 12
+You failed to claim the Gazelle!
+
+Player 2's turn.
+You currently have 3 victory points.
+and
++2 to Claw
++0 to Fang
++0 to Scale
++1 to Tail
+
+Which beast will you persue?
+1: A Elk, worth 3 points. It has 21 Claw, 20 Fang, 22 Scale, and 15 Tail.
+2: A Deer, worth 2 points. It has 20 Claw, 20 Fang, 14 Scale, and 22 Tail.
+3: A Bear, worth 3 points. It has 21 Claw, 20 Fang, 22 Scale, and 15 Tail.
+4: A Gazelle, worth 2 points. It has 20 Claw, 20 Fang, 14 Scale, and 22 Tail.
+5: A Bear, worth 3 points. It has 21 Claw, 20 Fang, 22 Scale, and 15 Tail.
+10: A Gazelle, worth 2 points. It has 20 Claw, 20 Fang, 14 Scale, and 22 Tail.
+
+Which attribute will you use?
+1: Claw
+2: Fang
+3: Scale
+4: Tail
+
+Rolled a 10
+Rolled a 2
+Total: 12
++ 1 = 13
+You failed to claim the Bear!
+
+Player 1's turn.
+You currently have 2 victory points.
+and
++0 to Claw
++2 to Fang
++0 to Scale
++0 to Tail
+
+Which beast will you persue?
+1: A Elk, worth 3 points. It has 21 Claw, 20 Fang, 22 Scale, and 15 Tail.
+2: A Deer, worth 2 points. It has 20 Claw, 20 Fang, 14 Scale, and 22 Tail.
+3: A Bear, worth 3 points. It has 21 Claw, 20 Fang, 22 Scale, and 15 Tail.
+4: A Gazelle, worth 2 points. It has 20 Claw, 20 Fang, 14 Scale, and 22 Tail.
+5: A Bear, worth 3 points. It has 21 Claw, 20 Fang, 22 Scale, and 15 Tail.
+10: A Gazelle, worth 2 points. It has 20 Claw, 20 Fang, 14 Scale, and 22 Tail.
+
+Which attribute will you use?
+1: Claw
+2: Fang
+3: Scale
+4: Tail
+
+Rolled a 5
+Rolled a 4
+Total: 13
++ 2 = 15
+You failed to claim the Gazelle!
+
+Player 2's turn.
+You currently have 3 victory points.
+and
++2 to Claw
++0 to Fang
++0 to Scale
++1 to Tail
+
+Which beast will you persue?
+1: A Elk, worth 3 points. It has 21 Claw, 20 Fang, 22 Scale, and 15 Tail.
+2: A Deer, worth 2 points. It has 20 Claw, 20 Fang, 14 Scale, and 22 Tail.
+3: A Bear, worth 3 points. It has 21 Claw, 20 Fang, 22 Scale, and 15 Tail.
+4: A Gazelle, worth 2 points. It has 20 Claw, 20 Fang, 14 Scale, and 22 Tail.
+5: A Bear, worth 3 points. It has 21 Claw, 20 Fang, 22 Scale, and 15 Tail.
+10: A Gazelle, worth 2 points. It has 20 Claw, 20 Fang, 14 Scale, and 22 Tail.
+
+Which attribute will you use?
+1: Claw
+2: Fang
+3: Scale
+4: Tail
+
+Rolled a 4
+Rolled a 5
+Total: 13
++ 1 = 14
+You failed to claim the Bear!
+
+Player 1's turn.
+You currently have 2 victory points.
+and
++0 to Claw
++2 to Fang
++0 to Scale
++0 to Tail
+
+Which beast will you persue?
+1: A Elk, worth 3 points. It has 21 Claw, 20 Fang, 22 Scale, and 15 Tail.
+2: A Deer, worth 2 points. It has 20 Claw, 20 Fang, 14 Scale, and 22 Tail.
+3: A Bear, worth 3 points. It has 21 Claw, 20 Fang, 22 Scale, and 15 Tail.
+4: A Gazelle, worth 2 points. It has 20 Claw, 20 Fang, 14 Scale, and 22 Tail.
+5: A Bear, worth 3 points. It has 21 Claw, 20 Fang, 22 Scale, and 15 Tail.
+10: A Gazelle, worth 2 points. It has 20 Claw, 20 Fang, 14 Scale, and 22 Tail.
+
+Which attribute will you use?
+1: Claw
+2: Fang
+3: Scale
+4: Tail
+
+Rolled a 3
+Rolled a 1
+Total: 4
++ 2 = 10
+You failed to claim the Gazelle!
+
+Player 2's turn.
+You currently have 3 victory points.
+and
++2 to Claw
++0 to Fang
++0 to Scale
++1 to Tail
+
+Which beast will you persue?
+1: A Elk, worth 3 points. It has 21 Claw, 20 Fang, 22 Scale, and 15 Tail.
+2: A Deer, worth 2 points. It has 20 Claw, 20 Fang, 14 Scale, and 22 Tail.
+3: A Bear, worth 3 points. It has 21 Claw, 20 Fang, 22 Scale, and 15 Tail.
+4: A Gazelle, worth 2 points. It has 20 Claw, 20 Fang, 14 Scale, and 22 Tail.
+5: A Bear, worth 3 points. It has 21 Claw, 20 Fang, 22 Scale, and 15 Tail.
+10: A Gazelle, worth 2 points. It has 20 Claw, 20 Fang, 14 Scale, and 22 Tail.
+
+Which attribute will you use?
+1: Claw
+2: Fang
+3: Scale
+4: Tail
+
+Rolled a 5
+Rolled a 1
+Total: 10
++ 1 = 11
+You failed to claim the Bear!
+
+Player 1's turn.
+You currently have 2 victory points.
+and
++0 to Claw
++2 to Fang
++0 to Scale
++0 to Tail
+
+Which beast will you persue?
+1: A Elk, worth 3 points. It has 21 Claw, 20 Fang, 22 Scale, and 15 Tail.
+2: A Deer, worth 2 points. It has 20 Claw, 20 Fang, 14 Scale, and 22 Tail.
+3: A Bear, worth 3 points. It has 21 Claw, 20 Fang, 22 Scale, and 15 Tail.
+4: A Gazelle, worth 2 points. It has 20 Claw, 20 Fang, 14 Scale, and 22 Tail.
+5: A Bear, worth 3 points. It has 21 Claw, 20 Fang, 22 Scale, and 15 Tail.
+10: A Gazelle, worth 2 points. It has 20 Claw, 20 Fang, 14 Scale, and 22 Tail.
+
+Which attribute will you use?
+1: Claw
+2: Fang
+3: Scale
+4: Tail
+
+Rolled a 1
+Rolled a 10
+Total: 11
++ 2 = 13
+You failed to claim the Gazelle!
+
+Player 2's turn.
+You currently have 3 victory points.
+and
++2 to Claw
++0 to Fang
++0 to Scale
++1 to Tail
+
+Which beast will you persue?
+1: A Elk, worth 3 points. It has 21 Claw, 20 Fang, 22 Scale, and 15 Tail.
+2: A Deer, worth 2 points. It has 20 Claw, 20 Fang, 14 Scale, and 22 Tail.
+3: A Bear, worth 3 points. It has 21 Claw, 20 Fang, 22 Scale, and 15 Tail.
+4: A Gazelle, worth 2 points. It has 20 Claw, 20 Fang, 14 Scale, and 22 Tail.
+5: A Bear, worth 3 points. It has 21 Claw, 20 Fang, 22 Scale, and 15 Tail.
+10: A Gazelle, worth 2 points. It has 20 Claw, 20 Fang, 14 Scale, and 22 Tail.
+
+Which attribute will you use?
+1: Claw
+2: Fang
+3: Scale
+4: Tail
+
+Rolled a 4
+Rolled a 10
+Total: 14
++ 1 = 15
+You claimed the Bear!
+
+Player 1's turn.
+You currently have 2 victory points.
+and
++0 to Claw
++2 to Fang
++0 to Scale
++0 to Tail
+
+Which beast will you persue?
+1: A Elk, worth 3 points. It has 21 Claw, 20 Fang, 22 Scale, and 15 Tail.
+2: A Deer, worth 2 points. It has 20 Claw, 20 Fang, 14 Scale, and 22 Tail.
+3: A Bear, worth 3 points. It has 21 Claw, 20 Fang, 22 Scale, and 15 Tail.
+4: A Gazelle, worth 2 points. It has 20 Claw, 20 Fang, 14 Scale, and 22 Tail.
+5: A Elk, worth 3 points. It has 21 Claw, 20 Fang, 22 Scale, and 15 Tail.
+10: A Gazelle, worth 2 points. It has 20 Claw, 20 Fang, 14 Scale, and 22 Tail.
+
+Which attribute will you use?
+1: Claw
+2: Fang
+3: Scale
+4: Tail
+
+Rolled a 10
+Rolled a 10
+Total: 20
++ 2 = 22
+You claimed the Gazelle!
+
+Player 2's turn.
+You currently have 10 victory points.
+and
++2 to Claw
++0 to Fang
++0 to Scale
++2 to Tail
+
+Which beast will you persue?
+1: A Elk, worth 3 points. It has 21 Claw, 20 Fang, 22 Scale, and 15 Tail.
+2: A Deer, worth 2 points. It has 20 Claw, 20 Fang, 14 Scale, and 22 Tail.
+3: A Bear, worth 3 points. It has 21 Claw, 20 Fang, 22 Scale, and 15 Tail.
+4: A Gazelle, worth 2 points. It has 20 Claw, 20 Fang, 14 Scale, and 22 Tail.
+5: A Elk, worth 3 points. It has 21 Claw, 20 Fang, 22 Scale, and 15 Tail.
+10: A Squirrel, worth 1 points. It has 5 Claw, 15 Fang, 20 Scale, and 20 Tail.
+
+Which attribute will you use?
+1: Claw
+2: Fang
+3: Scale
+4: Tail
+
+Rolled a 1
+Rolled a 5
+Total: 10
++ 2 = 12
+You failed to claim the Elk!
+
+Player 1's turn.
+You currently have 4 victory points.
+and
++0 to Claw
++3 to Fang
++0 to Scale
++0 to Tail
+
+Which beast will you persue?
+1: A Elk, worth 3 points. It has 21 Claw, 20 Fang, 22 Scale, and 15 Tail.
+2: A Deer, worth 2 points. It has 20 Claw, 20 Fang, 14 Scale, and 22 Tail.
+3: A Bear, worth 3 points. It has 21 Claw, 20 Fang, 22 Scale, and 15 Tail.
+4: A Gazelle, worth 2 points. It has 20 Claw, 20 Fang, 14 Scale, and 22 Tail.
+5: A Elk, worth 3 points. It has 21 Claw, 20 Fang, 22 Scale, and 15 Tail.
+10: A Squirrel, worth 1 points. It has 5 Claw, 15 Fang, 20 Scale, and 20 Tail.
+
+Which attribute will you use?
+1: Claw
+2: Fang
+3: Scale
+4: Tail
+
+Rolled a 4
+Rolled a 3
+Total: 11
++ 3 = 14
+You failed to claim the Elk!
+
+Player 2's turn.
+You currently have 10 victory points.
+and
++2 to Claw
++0 to Fang
++0 to Scale
++2 to Tail
+
+Which beast will you persue?
+1: A Elk, worth 3 points. It has 21 Claw, 20 Fang, 22 Scale, and 15 Tail.
+2: A Deer, worth 2 points. It has 20 Claw, 20 Fang, 14 Scale, and 22 Tail.
+3: A Bear, worth 3 points. It has 21 Claw, 20 Fang, 22 Scale, and 15 Tail.
+4: A Gazelle, worth 2 points. It has 20 Claw, 20 Fang, 14 Scale, and 22 Tail.
+5: A Elk, worth 3 points. It has 21 Claw, 20 Fang, 22 Scale, and 15 Tail.
+10: A Squirrel, worth 1 points. It has 5 Claw, 15 Fang, 20 Scale, and 20 Tail.
+
+Which attribute will you use?
+1: Claw
+2: Fang
+3: Scale
+4: Tail
+
+Rolled a 2
+Rolled a 10
+Total: 12
++ 2 = 14
+You failed to claim the Elk!
+
+Player 1's turn.
+You currently have 4 victory points.
+and
++0 to Claw
++3 to Fang
++0 to Scale
++0 to Tail
+
+Which beast will you persue?
+1: A Elk, worth 3 points. It has 21 Claw, 20 Fang, 22 Scale, and 15 Tail.
+2: A Deer, worth 2 points. It has 20 Claw, 20 Fang, 14 Scale, and 22 Tail.
+3: A Bear, worth 3 points. It has 21 Claw, 20 Fang, 22 Scale, and 15 Tail.
+4: A Gazelle, worth 2 points. It has 20 Claw, 20 Fang, 14 Scale, and 22 Tail.
+5: A Elk, worth 3 points. It has 21 Claw, 20 Fang, 22 Scale, and 15 Tail.
+10: A Squirrel, worth 1 points. It has 5 Claw, 15 Fang, 20 Scale, and 20 Tail.
+
+Which attribute will you use?
+1: Claw
+2: Fang
+3: Scale
+4: Tail
+
+Rolled a 3
+Rolled a 10
+Total: 13
++ 3 = 20
+You claimed the Deer!
+
+Player 2's turn.
+You currently have 10 victory points.
+and
++2 to Claw
++0 to Fang
++0 to Scale
++2 to Tail
+
+Which beast will you persue?
+1: A Elk, worth 3 points. It has 21 Claw, 20 Fang, 22 Scale, and 15 Tail.
+2: A Rabbit, worth 1 points. It has 5 Claw, 15 Fang, 20 Scale, and 20 Tail.
+3: A Bear, worth 3 points. It has 21 Claw, 20 Fang, 22 Scale, and 15 Tail.
+4: A Gazelle, worth 2 points. It has 20 Claw, 20 Fang, 14 Scale, and 22 Tail.
+5: A Elk, worth 3 points. It has 21 Claw, 20 Fang, 22 Scale, and 15 Tail.
+10: A Squirrel, worth 1 points. It has 5 Claw, 15 Fang, 20 Scale, and 20 Tail.
+
+Which attribute will you use?
+1: Claw
+2: Fang
+3: Scale
+4: Tail
+
+Rolled a 1
+Rolled a 2
+Total: 3
++ 2 = 5
+You failed to claim the Elk!
+
+Player 1's turn.
+You currently have 10 victory points.
+and
++0 to Claw
++4 to Fang
++0 to Scale
++0 to Tail
+
+Which beast will you persue?
+1: A Elk, worth 3 points. It has 21 Claw, 20 Fang, 22 Scale, and 15 Tail.
+2: A Rabbit, worth 1 points. It has 5 Claw, 15 Fang, 20 Scale, and 20 Tail.
+3: A Bear, worth 3 points. It has 21 Claw, 20 Fang, 22 Scale, and 15 Tail.
+4: A Gazelle, worth 2 points. It has 20 Claw, 20 Fang, 14 Scale, and 22 Tail.
+5: A Elk, worth 3 points. It has 21 Claw, 20 Fang, 22 Scale, and 15 Tail.
+10: A Squirrel, worth 1 points. It has 5 Claw, 15 Fang, 20 Scale, and 20 Tail.
+
+Which attribute will you use?
+1: Claw
+2: Fang
+3: Scale
+4: Tail
+
+Rolled a 5
+Rolled a 2
+Total: 11
++ 4 = 15
+You claimed the Rabbit!
+
+Player 2's turn.
+You currently have 10 victory points.
+and
++2 to Claw
++0 to Fang
++0 to Scale
++2 to Tail
+
+Which beast will you persue?
+1: A Elk, worth 3 points. It has 21 Claw, 20 Fang, 22 Scale, and 15 Tail.
+2: A Deer, worth 2 points. It has 20 Claw, 20 Fang, 14 Scale, and 22 Tail.
+3: A Bear, worth 3 points. It has 21 Claw, 20 Fang, 22 Scale, and 15 Tail.
+4: A Gazelle, worth 2 points. It has 20 Claw, 20 Fang, 14 Scale, and 22 Tail.
+5: A Elk, worth 3 points. It has 21 Claw, 20 Fang, 22 Scale, and 15 Tail.
+10: A Squirrel, worth 1 points. It has 5 Claw, 15 Fang, 20 Scale, and 20 Tail.
+
+Which attribute will you use?
+1: Claw
+2: Fang
+3: Scale
+4: Tail
+
+Rolled a 2
+Rolled a 2
+Total: 4
++ 2 = 10
+You failed to claim the Elk!
+
+Player 1's turn.
+You currently have 11 victory points.
+and
++0 to Claw
++5 to Fang
++0 to Scale
++0 to Tail
+
+Which beast will you persue?
+1: A Elk, worth 3 points. It has 21 Claw, 20 Fang, 22 Scale, and 15 Tail.
+2: A Deer, worth 2 points. It has 20 Claw, 20 Fang, 14 Scale, and 22 Tail.
+3: A Bear, worth 3 points. It has 21 Claw, 20 Fang, 22 Scale, and 15 Tail.
+4: A Gazelle, worth 2 points. It has 20 Claw, 20 Fang, 14 Scale, and 22 Tail.
+5: A Elk, worth 3 points. It has 21 Claw, 20 Fang, 22 Scale, and 15 Tail.
+10: A Squirrel, worth 1 points. It has 5 Claw, 15 Fang, 20 Scale, and 20 Tail.
+
+Which attribute will you use?
+1: Claw
+2: Fang
+3: Scale
+4: Tail
+
+Rolled a 5
+Rolled a 4
+Total: 13
++ 5 = 22
+You claimed the Deer!
+
+Player 2's turn.
+You currently have 10 victory points.
+and
++2 to Claw
++0 to Fang
++0 to Scale
++2 to Tail
+
+Which beast will you persue?
+1: A Elk, worth 3 points. It has 21 Claw, 20 Fang, 22 Scale, and 15 Tail.
+2: A Squirrel, worth 1 points. It has 5 Claw, 15 Fang, 20 Scale, and 20 Tail.
+3: A Bear, worth 3 points. It has 21 Claw, 20 Fang, 22 Scale, and 15 Tail.
+4: A Gazelle, worth 2 points. It has 20 Claw, 20 Fang, 14 Scale, and 22 Tail.
+5: A Elk, worth 3 points. It has 21 Claw, 20 Fang, 22 Scale, and 15 Tail.
+10: A Squirrel, worth 1 points. It has 5 Claw, 15 Fang, 20 Scale, and 20 Tail.
+
+Which attribute will you use?
+1: Claw
+2: Fang
+3: Scale
+4: Tail
+
+Rolled a 1
+Rolled a 1
+Total: 2
++ 2 = 4
+You failed to claim the Elk!
+
+Player 1's turn.
+You currently have 13 victory points.
+and
++0 to Claw
++10 to Fang
++0 to Scale
++0 to Tail
+
+Which beast will you persue?
+1: A Elk, worth 3 points. It has 21 Claw, 20 Fang, 22 Scale, and 15 Tail.
+2: A Squirrel, worth 1 points. It has 5 Claw, 15 Fang, 20 Scale, and 20 Tail.
+3: A Bear, worth 3 points. It has 21 Claw, 20 Fang, 22 Scale, and 15 Tail.
+4: A Gazelle, worth 2 points. It has 20 Claw, 20 Fang, 14 Scale, and 22 Tail.
+5: A Elk, worth 3 points. It has 21 Claw, 20 Fang, 22 Scale, and 15 Tail.
+10: A Squirrel, worth 1 points. It has 5 Claw, 15 Fang, 20 Scale, and 20 Tail.
+
+Which attribute will you use?
+1: Claw
+2: Fang
+3: Scale
+4: Tail
+
+Rolled a 3
+Rolled a 5
+Total: 12
+You claimed the Squirrel!
+
+Player 1 wins!

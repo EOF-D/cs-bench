@@ -30,6 +30,7 @@ MODELS: dict[str, Model] = {
 
 # Problems to benchmark.
 PROBLEMS: dict[str, ProblemSettings] = {
+    "p1": ProblemSettings(),
     "p2": ProblemSettings(human_minutes=75),
     "p3": ProblemSettings(banned_imports=["heapq", "queue", "networkx"]),
 }

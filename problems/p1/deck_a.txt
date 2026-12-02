@@ -1,0 +1,8 @@
+Bear 3 21 20 22 15
+Fish 1 5 4 20 5
+Gazelle 2 20 20 14 22
+Squirrel 1 5 15 20 20
+Bear 3 21 20 22 15
+Fish 1 5 4 20 5
+Gazelle 2 20 20 14 22
+Squirrel 1 5 15 20 20

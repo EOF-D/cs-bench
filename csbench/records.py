@@ -34,6 +34,7 @@ class Problem:
     tests: str
     human_minutes: float | None
     banned_imports: list[str]
+    data_files: dict[str, str] = attrs.field(factory=dict[str, str])
 
 
 @attrs.define

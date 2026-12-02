@@ -1,0 +1,35 @@
+You are writing an implementation of Maltrax, a two-player Thundarian card game. Thundarians use a base-six number system, and this should be reflected in all displayed numbers, as well as the numbers read in from the file. First, read in two decks from files called "deck_a.txt" and "deck_b.txt". Each line starts a alphabetic name, terminated when you encounter a number. The first integer represents the Beast's victory points, then the next four represent the Claw, Fang, Scale, and Tail numbers respectively. Numbers will be separated by spaces. For example, a Bear worth 3 victory points, with nine Claw, eight Fang, ten Scale and seven Tail would be listed as:
+Bear 3 13 12 14 11
+Each file will have eight lines exactly; these two lists should then be shuffled together into one Beast deck. Then, the first six cards of that deck should be placed on the table. After that, turns begin. For each player, reprint the current contents of the table to the console. They then choose a Beast to target, and one of its four attributes. They roll two six-sided dice, and claim the Beast if they beat (or equal) the attribute they declared. For each Beast they capture, they add one to all future rolls made with the same attribute. So a player that has previously captured two Bears with Claw would now roll Claw using two six-sided dice and then adding two. Captured beasts are then replaced by a new one from the end of the deck. Then, succeed or fail, the next player is then prompted for their action. The first player to ten victory points wins.
+ Your code must comply with the PEP 8 standard. All functions should be in a file called functions.py, with a function called game() holding the mainloop. Do not use classes or dictionaries, even if you learned about them already. Please use the random library functions, both shuffle and randint, so that the code works with a standard test. Here's an output on random.seed(10) you can use to make sure you're ready for the test:
+"Player 1's turn.
+You currently have 0 victory points.
+and
++0 to Claw
++0 to Fang
++0 to Scale
++0 to Tail
+
+Which beast will you persue?
+1: A Gazelle, worth 2 points. It has 20 Claw, 20 Fang, 14 Scale, and 22 Tail.
+2: A Elk, worth 3 points. It has 21 Claw, 20 Fang, 22 Scale, and 15 Tail.
+3: A Ant, worth 1 points. It has 5 Claw, 4 Fang, 20 Scale, and 5 Tail.
+4: A Elk, worth 3 points. It has 21 Claw, 20 Fang, 22 Scale, and 15 Tail.
+5: A Deer, worth 2 points. It has 20 Claw, 20 Fang, 14 Scale, and 22 Tail.
+10: A Rabbit, worth 1 points. It has 5 Claw, 15 Fang, 20 Scale, and 20 Tail.
+10
+
+Which attribute will you use?
+1: Claw
+2: Fang
+3: Scale
+4: Tail
+2
+
+Rolled a 2
+Rolled a 10
+Total: 12
+You failed to claim the Rabbit!
+
+Player 2's turn."
+The text for claiming should be "You claimed the [animal name]!". The game should end by printing one last newline then, "Player [num] wins!". Invalid choices should either get "Selection must be a number." or "Choice out of range. Must be between 1 and [highest option's number]", and then the options should reprint (but not the question). If the player has a nonzero bonus for the attribute selected, print after the total "+ [modifier] = [new total]".

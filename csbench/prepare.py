@@ -31,7 +31,16 @@ def prepare() -> None:
             if path.name != test_file
         }
 
-        result = run_tests(reference, test_file, tests)
+        # Other files are fixtures the tests read.
+        data_files = {
+            path.name: path.read_text(encoding="utf-8")
+            for path in sorted(problem_dir.iterdir())
+            if path.is_file()
+            and path.suffix != ".py"
+            and path.name != "instructions.txt"
+        }
+
+        result = run_tests(reference, test_file, tests, data_files)
         if not result.passed:
             print(f"drop {problem_id}: {result.failed or result.tail}")
             dropped += 1
@@ -48,6 +57,7 @@ def prepare() -> None:
                 tests=tests,
                 human_minutes=settings.human_minutes,
                 banned_imports=settings.banned_imports,
+                data_files=data_files,
             )
         )
 
