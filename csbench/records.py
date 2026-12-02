@@ -54,7 +54,7 @@ class Response:
 @attrs.define
 class TestRun:
     passed: bool
-    failed: list[str]
+    failed: dict[str, str]
     timed_out: bool
     tail: str
 
@@ -68,7 +68,7 @@ class Row:
     sample: int
     status: str = ""  # One of pass, test_fail, timeout or no_code.
     stop_reason: str | None = None
-    failed_tests: list[str] = attrs.field(factory=list[str])
+    failed_tests: dict[str, str] = attrs.field(factory=dict[str, str])
     tail: str = ""
     pep8: int | None = None
     banned: list[str] = attrs.field(factory=list[str])

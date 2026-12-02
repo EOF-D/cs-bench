@@ -10,6 +10,26 @@ from .records import TestRun
 
 TAIL_LINES = 20
 
+# unittest prints these lines around each failure.
+BLOCK_RULE = "=" * 70
+SECTION_RULE = "-" * 70
+
+
+def parse_failures(output: str) -> dict[str, str]:
+    """Map each failed test, as "test_x (mod.Class.test_x)", to its traceback."""
+    failures: dict[str, str] = {}
+
+    for block in output.split(BLOCK_RULE):
+        header, _, body = block.strip().partition(SECTION_RULE)
+        if not header.startswith(("FAIL: ", "ERROR: ")):
+            continue
+
+        # Keep the whole traceback, so the report can cite the failing line.
+        name = header.split(": ", 1)[1].strip()
+        failures[name] = body.split(SECTION_RULE)[0].strip()
+
+    return failures
+
 
 def run_tests(
     files: dict[str, str],
@@ -45,18 +65,13 @@ def run_tests(
         except subprocess.TimeoutExpired:
             remove = [*config.DOCKER, "rm", "-f", container]
             subprocess.run(remove, capture_output=True)
-            return TestRun(passed=False, failed=[], timed_out=True, tail="")
+            return TestRun(passed=False, failed={}, timed_out=True, tail="")
 
-    lines = (proc.stdout + proc.stderr).splitlines()
-    failed = [
-        line.split(": ", 1)[1]
-        for line in lines
-        if line.startswith(("FAIL: ", "ERROR: "))
-    ]
+    output = proc.stdout + proc.stderr
 
     return TestRun(
         passed=proc.returncode == 0,
-        failed=failed,
+        failed=parse_failures(output),
         timed_out=False,
-        tail="\n".join(lines[-TAIL_LINES:]),
+        tail="\n".join(output.splitlines()[-TAIL_LINES:]),
     )
